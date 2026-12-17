@@ -1,7 +1,7 @@
 {
-  "updated": "2026-11-24",
+  "updated": "2026-12-17",
   "status": "seed",
-  "note": "2026-11-24：HPE、DELL 因 AI 硬體趨勢失效移出趨勢名單，名額暫缺（18/20），不硬補。",
+  "note": "2026-12-17：HPE、DELL 因連續兩日止穩，補回趨勢名單（20/20）。基本面 19/20（NVDA 空缺）。",
   "items": [
     {
       "ticker": "MSFT",
@@ -1685,6 +1685,64 @@
       "catalystsPlain": "看新藥過審與官司進度。",
       "added": "2026-11-24",
       "lastReviewed": "2026-11-24",
+      "auto": true
+    },
+    {
+      "ticker": "HPE",
+      "name": "Hewlett Packard Enterprise Company",
+      "aliases": [
+        "Hewlett Packard Enterprise Company"
+      ],
+      "sector": "科技",
+      "path": [
+        "科技",
+        "硬體與設備",
+        "電子設備"
+      ],
+      "bucket": "satellite",
+      "conviction": 2,
+      "list": "trend",
+      "thesis": "AI 伺服器與儲存需求帶動，連續兩日止穩後重回趨勢名單；趨勢跟隨，不預測基本面。",
+      "catalysts": [
+        "AI 伺服器訂單"
+      ],
+      "invalidation": "收盤跌破 50 日均線且相對大盤轉弱。",
+      "background": "Hewlett Packard Enterprise 是美國的科技公司，主要賣給企業用的伺服器、儲存設備、網路設備與相關解決方案，也提供IT服務。收入來自硬體銷售與後續的服務合約，客戶以企業與機構為主。",
+      "recent": "近期有華爾街分析師對該公司股票發表看法的報導。近一年股價上漲約 124.9%，風險評級為低。",
+      "thesisPlain": "它跟著 AI 硬體的趨勢走；之前跌太凶先移出，現在止穩才放回來。",
+      "invalidationPlain": "跌破關鍵均線、比大盤弱就再移出。",
+      "catalystsPlain": "看 AI 伺服器與儲存的需求。",
+      "added": "2026-12-18",
+      "lastReviewed": "2026-12-18",
+      "auto": true
+    },
+    {
+      "ticker": "DELL",
+      "name": "Dell Technologies Inc.",
+      "aliases": [
+        "Dell Technologies Inc."
+      ],
+      "sector": "科技",
+      "path": [
+        "科技",
+        "硬體與設備",
+        "電子設備"
+      ],
+      "bucket": "satellite",
+      "conviction": 2,
+      "list": "trend",
+      "thesis": "AI 伺服器與儲存需求帶動，連續兩日止穩後重回趨勢名單；趨勢跟隨，不預測基本面。",
+      "catalysts": [
+        "AI 伺服器訂單"
+      ],
+      "invalidation": "收盤跌破 50 日均線且相對大盤轉弱。",
+      "background": "總部位於美國德州圓石市的電腦硬體公司，主要從事個人電腦、伺服器、儲存設備與相關解決方案的設計、製造與銷售，並提供資訊服務。收入來自硬體銷售與企業IT解決方案。",
+      "recent": "近期沒有單一重大事件；過去一年股價上漲約 165.0%，風險評級為低。",
+      "thesisPlain": "它跟著 AI 硬體的趨勢走；之前跌太凶先移出，現在止穩才放回來。",
+      "invalidationPlain": "跌破關鍵均線、比大盤弱就再移出。",
+      "catalystsPlain": "看 AI 伺服器與儲存的需求。",
+      "added": "2026-12-18",
+      "lastReviewed": "2026-12-18",
       "auto": true
     }
   ],

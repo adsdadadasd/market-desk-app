@@ -3,3 +3,5 @@
 {"at":"2026-11-23T21:15:13.562Z","action":"replace","list":"fundamental","out":"UNH","in":"JNJ","reason":"UNH 週線 -18.4%、原因未確認，弱勢未止；JNJ 低波動防禦型替代"}
 {"at":"2026-11-24T21:15:12.288Z","action":"remove","list":"trend","ticker":"HPE","reason":"AI 硬體連續三日重挫，HPE 財報超預期仍跌 16%，趨勢失效"}
 {"at":"2026-11-24T21:15:12.291Z","action":"remove","list":"trend","ticker":"DELL","reason":"AI 硬體連續三日重挫，HPE 財報超預期仍跌 16%，趨勢失效"}
+{"at":"2026-12-17T21:22:06.271Z","action":"add","list":"trend","ticker":"HPE","reason":"連續兩個交易日未再出現 -5% 以上跌幅，趨勢條件恢復"}
+{"at":"2026-12-17T21:22:06.274Z","action":"add","list":"trend","ticker":"DELL","reason":"連續兩個交易日未再出現 -5% 以上跌幅，趨勢條件恢復"}
